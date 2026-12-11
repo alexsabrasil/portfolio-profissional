@@ -1,0 +1,1738 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alexsandra Tavares | Cibersegurança, Blue Team &amp; DevSecOps</title>
+  <meta name="description" content="Portfólio de Alexsandra Tavares: Cibersegurança, Blue Team, Gestão de Vulnerabilidades, DevSecOps e Engenharia de Software integrados à Educação." />
+  <meta name="keywords" content="Alexsandra Tavares, Cibersegurança, Blue Team, Gestão de Vulnerabilidades, DevSecOps, DevOps, Security Awareness, Engenharia de Software, OpenVAS, DefectDojo" />
+  <meta name="author" content="Alexsandra Tavares" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Alexsandra Tavares | Cibersegurança, Blue Team &amp; DevSecOps" />
+  <meta property="og:description" content="Da Educação à Tecnologia: conectando conhecimento, inovação e segurança digital." />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="profile:first_name" content="Alexsandra" />
+  <meta property="profile:last_name" content="Tavares" />
+
+  <!-- Schema.org JSON-LD: Person & ProfilePage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "dateModified": "2026-12-10",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Alexsandra Tavares",
+      "jobTitle": "Cibersegurança | Blue Team | DevSecOps | Engenharia de Software",
+      "description": "Da Educação à Tecnologia: conectando conhecimento, inovação e segurança digital. Experiência prática em Cibersegurança, Gestão de Vulnerabilidades, Blue Team e DevOps, estudante de Engenharia de Software e Embaixadora Estudantil do Google 2026.",
+      "email": "mailto:alexsa.tavares@gmail.com",
+      "sameAs": [
+        "https://github.com/alexsabrasil",
+        "https://www.linkedin.com/in/aletavaress"
+      ],
+      "knowsAbout": [
+        "Cibersegurança",
+        "Blue Team",
+        "Gestão de Vulnerabilidades",
+        "DevSecOps",
+        "DevOps",
+        "Security Awareness",
+        "Engenharia de Software",
+        "Cloud Computing",
+        "Acessibilidade Digital",
+        "Tecnologia Assistiva"
+      ]
+    }
+  }
+  </script>
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#0A1120',
+              900: '#131C31',
+              800: '#1A2640',
+              700: '#24324D',
+            },
+            ice: '#F8FAFC',
+            cool: '#CBD5E1',
+            cyber: '#38BDF8',
+            emeraldShield: '#34D399',
+            googleBlue: '#4285F4',
+            googleRed: '#EA4335',
+            googleYellow: '#FBBC05',
+            googleGreen: '#34A853',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    body {
+      background-color: #0A1120;
+      color: #F8FAFC;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    /* Padrão de grade arquitetônica sutil e minimalista */
+    .bg-grid-pattern {
+      background-image: radial-gradient(rgba(56, 189, 248, 0.08) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+
+    /* Foco visível de alto contraste (WCAG 2.2 AA) */
+    *:focus-visible {
+      outline: 2px solid #38BDF8;
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    /* Skip Link acessível */
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 16px;
+      background: #38BDF8;
+      color: #0A1120;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 8px;
+      z-index: 100;
+      transition: top 0.2s ease;
+    }
+    .skip-link:focus {
+      top: 16px;
+    }
+
+    /* Respeito rigoroso a prefers-reduced-motion */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+      scroll-padding-top: 5.5rem;
+    }
+
+    body {
+      background-color: #0A1120;
+      color: #F8FAFC;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    section[id] {
+      scroll-margin-top: 5.5rem;
+    }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* Scrollbar discreta */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0A1120;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #24324D;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #38BDF8;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-cyber selection:text-navy-950">
+
+  <!-- Skip Link para navegação por teclado -->
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+  <!-- CABEÇALHO E NAVEGAÇÃO FIXA -->
+  <header class="sticky top-0 z-40 bg-navy-950/95 backdrop-blur-md border-b border-navy-700">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Marca / Identidade -->
+        <a href="#inicio" class="flex items-center gap-3 group min-h-[44px]" aria-label="Alexsandra Tavares - Voltar ao início">
+          <span class="w-9 h-9 rounded-lg bg-navy-900 border border-cyber/40 flex items-center justify-center text-cyber font-mono font-semibold text-sm">
+            AT
+          </span>
+          <div class="flex flex-col">
+            <span class="font-display font-bold text-ice text-base sm:text-lg tracking-tight leading-tight">
+              Alexsandra Tavares
+            </span>
+            <span class="font-mono text-[11px] text-cyber tracking-wide hidden sm:inline">
+              SecOps &bull; Blue Team &bull; Educação
+            </span>
+          </div>
+        </a>
+
+        <!-- Menu Desktop -->
+        <nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-1 xl:gap-2">
+          <a href="#sobre" class="px-3 py-2.5 text-sm font-medium text-cool hover:text-cyber transition-colors rounded-lg">Sobre</a>
+          <a href="#trajetoria" class="px-3 py-2.5 text-sm font-medium text-cool hover:text-cyber transition-colors rounded-lg">Trajetória</a>
+          <a href="#competencias" class="px-3 py-2.5 text-sm font-medium text-cool hover:text-cyber transition-colors rounded-lg">Competências</a>
+          <a href="#experiencia" class="px-3 py-2.5 text-sm font-medium text-cool hover:text-cyber transition-colors rounded-lg">Experiência</a>
+          <a href="#projetos" class="px-3 py-2.5 text-sm font-medium text-cool hover:text-cyber transition-colors rounded-lg">Projetos</a>
+          <a href="#formacao" class="px-3 py-2.5 text-sm font-medium text-cool hover:text-cyber transition-colors rounded-lg">Formação</a>
+          <a href="#embaixadores-google" class="px-3 py-2.5 text-sm font-medium text-cool hover:text-cyber transition-colors rounded-lg">Google 2026</a>
+          <a href="#pesquisa" class="px-3 py-2.5 text-sm font-medium text-cool hover:text-cyber transition-colors rounded-lg">Pesquisa</a>
+          <a href="#contato" class="ml-2 px-4 py-2.5 text-sm font-semibold bg-cyber text-navy-950 hover:bg-sky-300 transition-colors rounded-lg">
+            Contato
+          </a>
+        </nav>
+
+        <!-- Botão Menu Mobile -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-lg text-cool hover:text-ice hover:bg-navy-900 border border-navy-700 min-w-[44px] min-h-[44px]"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Abrir menu de navegação"
+        >
+          <svg id="icon-menu-open" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-menu-close" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Expansível -->
+    <nav id="mobile-menu" aria-label="Navegação móvel" class="hidden lg:hidden bg-navy-900 border-b border-navy-700 px-4 pt-2 pb-5">
+      <div class="flex flex-col space-y-1">
+        <a href="#sobre" class="mobile-nav-link px-3 py-3 text-base font-medium text-cool hover:text-cyber hover:bg-navy-950/60 rounded-lg">Sobre Mim</a>
+        <a href="#trajetoria" class="mobile-nav-link px-3 py-3 text-base font-medium text-cool hover:text-cyber hover:bg-navy-950/60 rounded-lg">Linha do Tempo</a>
+        <a href="#competencias" class="mobile-nav-link px-3 py-3 text-base font-medium text-cool hover:text-cyber hover:bg-navy-950/60 rounded-lg">Competências</a>
+        <a href="#experiencia" class="mobile-nav-link px-3 py-3 text-base font-medium text-cool hover:text-cyber hover:bg-navy-950/60 rounded-lg">Experiência Prática</a>
+        <a href="#projetos" class="mobile-nav-link px-3 py-3 text-base font-medium text-cool hover:text-cyber hover:bg-navy-950/60 rounded-lg">Projetos de Destaque</a>
+        <a href="#formacao" class="mobile-nav-link px-3 py-3 text-base font-medium text-cool hover:text-cyber hover:bg-navy-950/60 rounded-lg">Formação e Qualificações</a>
+        <a href="#embaixadores-google" class="mobile-nav-link px-3 py-3 text-base font-medium text-cool hover:text-cyber hover:bg-navy-950/60 rounded-lg">Embaixadores Google 2026</a>
+        <a href="#pesquisa" class="mobile-nav-link px-3 py-3 text-base font-medium text-cool hover:text-cyber hover:bg-navy-950/60 rounded-lg">Pesquisa Científica</a>
+        <a href="#contato" class="mobile-nav-link mt-2 px-4 py-3 text-center text-base font-semibold bg-cyber text-navy-950 rounded-lg">Entrar em Contato</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main id="conteudo-principal">
+
+    <!-- 1. HERO SECTION -->
+    <section id="inicio" class="relative bg-grid-pattern border-b border-navy-700 py-16 sm:py-24 lg:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Coluna Esquerda: Apresentação Profissional e Botões de Navegação -->
+          <div class="lg:col-span-8">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-900 border border-navy-700 text-xs sm:text-sm font-mono text-emeraldShield mb-6">
+              <span class="w-2 h-2 rounded-full bg-emeraldShield" aria-hidden="true"></span>
+              <span>Conhecimento &bull; Segurança &bull; Inovação</span>
+            </div>
+
+            <!-- Único H1 da página -->
+            <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl text-ice tracking-tight leading-[1.12] mb-3">
+              Alexsandra Tavares
+            </h1>
+
+            <p class="font-mono text-sm sm:text-base lg:text-lg text-cyber font-semibold tracking-wide mb-4">
+              Cibersegurança | Blue Team | DevSecOps | Engenharia de Software
+            </p>
+
+            <p class="font-display font-semibold text-lg sm:text-xl text-ice/95 mb-5">
+              Da Educação à Tecnologia: conectando conhecimento, inovação e segurança digital.
+            </p>
+
+            <div class="space-y-3 text-sm sm:text-base text-cool max-w-3xl mb-8 leading-relaxed">
+              <p>
+                Profissional com experiência prática em Cibersegurança, Gestão de Vulnerabilidades, Blue Team e DevOps, estudante de Engenharia de Software e Embaixadora Estudantil do Google 2026.
+              </p>
+              <p>
+                Integro mais de 15 anos de experiência na Educação à tecnologia, à segurança digital, à automação e à conscientização em Segurança da Informação, valorizando o desenvolvimento de soluções seguras, acessíveis e inovadoras.
+              </p>
+            </div>
+
+            <!-- Chamadas para Ação (CTAs) -->
+            <div class="flex flex-wrap items-center gap-3 sm:gap-4 mb-10">
+              <a href="#projetos" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-cyber text-navy-950 font-semibold text-sm sm:text-base hover:bg-sky-300 transition-colors min-h-[48px]">
+                <span>Explorar Projetos</span>
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+              </a>
+
+              <a href="https://github.com/alexsabrasil" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg bg-navy-900 text-ice border border-navy-700 hover:border-cyber text-sm sm:text-base font-medium transition-colors min-h-[48px]">
+                <svg class="w-5 h-5 text-cyber" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/aletavaress" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg bg-navy-900 text-ice border border-navy-700 hover:border-cyber text-sm sm:text-base font-medium transition-colors min-h-[48px]">
+                <svg class="w-5 h-5 text-cyber" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+
+            <!-- Áreas Prioritárias -->
+            <div class="pt-6 border-t border-navy-700/80">
+              <p class="font-mono text-xs uppercase tracking-wider text-cool mb-3">Áreas de Atuação e Interesse</p>
+              <ul class="flex flex-wrap gap-2" aria-label="Áreas prioritárias de atuação">
+                <li class="px-3 py-1.5 rounded-md bg-navy-900 border border-navy-700 font-mono text-xs text-cyber">Cibersegurança &amp; Blue Team</li>
+                <li class="px-3 py-1.5 rounded-md bg-navy-900 border border-navy-700 font-mono text-xs text-cyber">Gestão de Vulnerabilidades</li>
+                <li class="px-3 py-1.5 rounded-md bg-navy-900 border border-navy-700 font-mono text-xs text-cyber">DevSecOps &amp; DevOps</li>
+                <li class="px-3 py-1.5 rounded-md bg-navy-900 border border-navy-700 font-mono text-xs text-cyber">Cloud Computing</li>
+                <li class="px-3 py-1.5 rounded-md bg-navy-900 border border-navy-700 font-mono text-xs text-cyber">Engenharia de Software</li>
+                <li class="px-3 py-1.5 rounded-md bg-navy-900 border border-navy-700 font-mono text-xs text-emeraldShield">Security Awareness</li>
+              </ul>
+            </div>
+          </div>
+          <!-- Coluna Direita: Fotografia profissional real (assets/images/perfil.png) com fallback discreto AT -->
+          <div class="lg:col-span-4 flex justify-center lg:justify-end">
+            <div class="relative w-64 h-80 sm:w-72 sm:h-96 rounded-2xl bg-navy-900 border border-navy-700 p-3 shadow-xl">
+              <div id="profile-fallback" class="w-full h-full rounded-xl bg-navy-950 border border-cyber/30 flex flex-col items-center justify-center text-center p-4">
+                <span class="font-display font-extrabold text-4xl sm:text-5xl text-cyber tracking-wider">AT</span>
+                <span class="font-mono text-xs text-cool mt-2">Alexsandra Tavares</span>
+                <span class="font-mono text-[10px] text-cool/70 mt-1">assets/images/perfil.png</span>
+              </div>
+              <img
+                id="profile-photo"
+                src="assets/images/perfil.png"
+                alt="Retrato profissional de Alexsandra Tavares palestrado ao microfone com blazer rosa, blusa preta e óculos sem aro, diante de tela com os temas Tecnologia, Inclusão e Oportunidades."
+                class="hidden w-full h-full object-cover object-top rounded-xl"
+                onload="this.classList.remove('hidden'); document.getElementById('profile-fallback').classList.add('hidden');"
+                onerror="this.remove();"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SOBRE MIM E TRAJETÓRIA PROFISSIONAL -->
+    <section id="sobre" class="py-16 sm:py-20 border-b border-navy-700">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12">
+          <span class="font-mono text-xs uppercase tracking-widest text-cyber">01. Identidade &amp; Propósito</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-ice mt-2">
+            Trajetória Multidisciplinar: O Fator Humano e Técnico na Segurança Digital
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-7 space-y-5 text-cool text-base leading-relaxed">
+            <p>
+              Minha trajetória une a solidez pedagógica à prática em Tecnologia da Informação. Sistemas seguros dependem tanto de controles técnicos bem estruturados quanto de pessoas preparadas para identificar riscos e atuar preventivamente.
+            </p>
+            <p>
+              Ao longo de <strong class="text-ice font-semibold">mais de 15 anos na Educação</strong>, consolidei diferenciais diretamente aplicáveis à área de Tecnologia: <strong class="text-ice font-semibold">Security Awareness</strong>, <strong class="text-ice font-semibold">comunicação técnica</strong> clara, <strong class="text-ice font-semibold">prevenção à engenharia social e conscientização</strong>, <strong class="text-ice font-semibold">acessibilidade digital</strong>, <strong class="text-ice font-semibold">documentação técnica</strong> e <strong class="text-ice font-semibold">liderança com aprendizagem colaborativa</strong>.
+            </p>
+            <p>
+              Em 2026, aprofundei minha atuação prática em <strong class="text-ice font-semibold">Gestão de Vulnerabilidades (Residência Hackers do Bem / RNP)</strong>, <strong class="text-ice font-semibold">DevOps e DevSecOps (Programa FAP / Aponti Academy)</strong> e liderança estudantil como <strong class="text-ice font-semibold">Embaixadora Estudantil do Google</strong>, conectando rigor técnico, automação e inclusão digital.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+            <div class="bg-navy-900 border border-navy-700 rounded-xl p-6">
+              <div class="flex items-center gap-3 mb-3">
+                <span class="p-2 rounded-lg bg-navy-950 border border-cyber/30 text-cyber" aria-hidden="true">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  </svg>
+                </span>
+                <h3 class="font-display font-bold text-lg text-ice">Mentalidade Defensiva &amp; Documentação</h3>
+              </div>
+              <p class="text-sm text-cool">
+                Atuação focada em análise de riscos, verificação de vulnerabilidades, automação de pipelines e registros técnicos claros para apoiar equipes de desenvolvimento e operações.
+              </p>
+            </div>
+
+            <div class="bg-navy-900 border border-navy-700 rounded-xl p-6">
+              <div class="flex items-center gap-3 mb-3">
+                <span class="p-2 rounded-lg bg-navy-950 border border-emeraldShield/30 text-emeraldShield" aria-hidden="true">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                  </svg>
+                </span>
+                <h3 class="font-display font-bold text-lg text-ice">Security Awareness &amp; Inclusão</h3>
+              </div>
+              <p class="text-sm text-cool">
+                Experiência na elaboração de oficinas de conscientização contra engenharia social e phishing, além de pesquisa aplicada em acessibilidade digital e aprendizagem colaborativa.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. LINHA DO TEMPO: DA EDUCAÇÃO À TECNOLOGIA -->
+    <section id="trajetoria" class="py-16 sm:py-20 border-b border-navy-700 bg-navy-900/30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12">
+          <span class="font-mono text-xs uppercase tracking-widest text-cyber">02. Evolução Profissional</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-ice mt-2">
+            Linha do Tempo: Da Educação à Tecnologia
+          </h2>
+        </div>
+
+        <ol class="relative border-l-2 border-navy-700 ml-3 sm:ml-6 space-y-10">
+          <!-- Marco 1 -->
+          <li class="pl-6 sm:pl-8 relative">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-navy-950 border-2 border-emeraldShield" aria-hidden="true"></span>
+            <span class="font-mono text-xs text-emeraldShield uppercase tracking-wider">Base Consolidada &bull; +15 Anos</span>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-ice mt-1">
+              Atuação Profissional em Educação, Psicopedagogia e Neuropsicopedagogia
+            </h3>
+            <p class="text-sm sm:text-base text-cool mt-2 max-w-3xl">
+              Licenciatura em Pedagogia e pós-graduações em Psicopedagogia e Neuropsicopedagogia. Mais de 15 anos dedicados ao planejamento formativo, elaboração de recursos didáticos, inclusão educacional, comunicação com diversos públicos e gestão de múltiplas demandas.
+            </p>
+          </li>
+
+          <!-- Marco 2 -->
+          <li class="pl-6 sm:pl-8 relative">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-navy-950 border-2 border-cyber" aria-hidden="true"></span>
+            <span class="font-mono text-xs text-cyber uppercase tracking-wider">Transição de Carreira &amp; Engenharia</span>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-ice mt-1">
+              Especialização e Graduações em Engenharia de Software e Segurança da Informação
+            </h3>
+            <p class="text-sm sm:text-base text-cool mt-2 max-w-3xl">
+              Conclusão da pós-graduação em Engenharia de Software e ingresso nas graduações em Engenharia de Software e Segurança da Informação (UniFatecie), estruturando base técnica em programação, bancos de dados, arquitetura de sistemas e segurança digital.
+            </p>
+          </li>
+
+          <!-- Marco 3 -->
+          <li class="pl-6 sm:pl-8 relative">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-navy-950 border-2 border-cyber" aria-hidden="true"></span>
+            <span class="font-mono text-xs text-cyber uppercase tracking-wider">2026 &bull; Prática em Cibersegurança e DevOps</span>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-ice mt-1">
+              Residência Hackers do Bem / RNP e Programas de Formação Técnica
+            </h3>
+            <p class="text-sm sm:text-base text-cool mt-2 max-w-3xl">
+              Atuação prática em Gestão Preventiva de Vulnerabilidades no PoP-MG (OpenVAS/GVM e DefectDojo), participação no projeto colaborativo FullFast (Programa FAP / Aponti Academy) e formação intensiva em backend, cloud e segurança ofensiva/defensiva.
+            </p>
+          </li>
+
+          <!-- Marco 4 -->
+          <li class="pl-6 sm:pl-8 relative">
+            <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-navy-950 border-2 border-emeraldShield" aria-hidden="true"></span>
+            <span class="font-mono text-xs text-emeraldShield uppercase tracking-wider">2026 &bull; Liderança Comunitária &amp; Pesquisa</span>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-ice mt-1">
+              Embaixadora Estudantil Google 2026 e Pesquisa em Acessibilidade Digital
+            </h3>
+            <p class="text-sm sm:text-base text-cool mt-2 max-w-3xl">
+              Conquista dos níveis Exploradora, Expert de Comunidade e Catalisadora (1.960 pontos acumulados até a Semana 15), condução de encontro presencial na Aponti Academy em 27/11/2026 e homologação do resumo científico sobre Tecnologia Assistiva e Acessibilidade Digital em 09/12/2026.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. COMPETÊNCIAS TÉCNICAS E COMPORTAMENTAIS -->
+    <section id="competencias" class="py-16 sm:py-20 border-b border-navy-700">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12">
+          <span class="font-mono text-xs uppercase tracking-widest text-cyber">03. Matriz de Habilidades</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-ice mt-2">
+            Competências Técnicas e Comportamentais
+          </h2>
+          <p class="text-sm text-cool mt-2">
+            Organização transparente distinguindo ferramentas praticadas em projetos e laboratórios de conhecimentos introdutórios estudados.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Card 1: Cibersegurança & Blue Team -->
+          <article class="bg-navy-900 border border-navy-700 rounded-xl p-6 sm:p-7">
+            <h3 class="font-display font-bold text-lg text-ice flex items-center gap-2.5 mb-4">
+              <span class="w-2.5 h-2.5 rounded-full bg-cyber" aria-hidden="true"></span>
+              Cibersegurança e Blue Team
+            </h3>
+            <div class="space-y-3">
+              <div>
+                <span class="block font-mono text-[11px] uppercase tracking-wider text-cyber mb-2">Prática e Operação</span>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Gestão de Vulnerabilidades</span>
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">OpenVAS / GVM</span>
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">DefectDojo</span>
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">CVSS e Análise de Riscos</span>
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Security Awareness</span>
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Engenharia Social e Phishing</span>
+                </div>
+              </div>
+              <div class="pt-2 border-t border-navy-800">
+                <span class="block font-mono text-[11px] uppercase tracking-wider text-cool/80 mb-2">Conhecimentos Introdutórios &amp; Formação</span>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950/60 border border-dashed border-navy-700 font-mono text-xs text-cool">Fundamentos de Resposta a Incidentes</span>
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950/60 border border-dashed border-navy-700 font-mono text-xs text-cool">Fundamentos de Pentest Mobile Android</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: DevOps, DevSecOps & Cloud -->
+          <article class="bg-navy-900 border border-navy-700 rounded-xl p-6 sm:p-7">
+            <h3 class="font-display font-bold text-lg text-ice flex items-center gap-2.5 mb-4">
+              <span class="w-2.5 h-2.5 rounded-full bg-cyber" aria-hidden="true"></span>
+              DevOps, DevSecOps e Cloud
+            </h3>
+            <div class="space-y-3">
+              <div>
+                <span class="block font-mono text-[11px] uppercase tracking-wider text-cyber mb-2">Prática e Laboratórios</span>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Docker &amp; Docker Compose</span>
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Docker Multi-Stage</span>
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Git &amp; GitHub</span>
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">GitHub Actions &amp; CI/CD</span>
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Jenkins</span>
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Terraform &amp; LocalStack</span>
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Ansible, Molecule &amp; Testinfra</span>
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Kubernetes</span>
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Prometheus, Alertmanager &amp; Grafana</span>
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Trivy &amp; Gitleaks</span>
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Infraestrutura como Código (IaC)</span>
+                </div>
+              </div>
+              <div class="pt-2 border-t border-navy-800">
+                <span class="block font-mono text-[11px] uppercase tracking-wider text-cool/80 mb-2">Conhecimentos Introdutórios</span>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-md bg-navy-950/60 border border-dashed border-navy-700 font-mono text-xs text-cool">Fundamentos de AWS, Azure e Google Cloud</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Engenharia de Software, IA & Dados -->
+          <article class="bg-navy-900 border border-navy-700 rounded-xl p-6 sm:p-7">
+            <h3 class="font-display font-bold text-lg text-ice flex items-center gap-2.5 mb-4">
+              <span class="w-2.5 h-2.5 rounded-full bg-emeraldShield" aria-hidden="true"></span>
+              Engenharia de Software, IA e Dados
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Python &amp; Django</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">JavaScript &amp; Node.js</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">TypeScript</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">React</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">HTML5 &amp; CSS3</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">SQL &amp; PostgreSQL</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">MongoDB &amp; Redis</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">C# &amp; .NET</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Firebase</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">APIs REST</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Engenharia de Prompts</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Google Gemini</span>
+            </div>
+          </article>
+
+          <!-- Card 4: Competências Comportamentais & Idiomas -->
+          <article class="bg-navy-900 border border-navy-700 rounded-xl p-6 sm:p-7">
+            <h3 class="font-display font-bold text-lg text-ice flex items-center gap-2.5 mb-4">
+              <span class="w-2.5 h-2.5 rounded-full bg-emeraldShield" aria-hidden="true"></span>
+              Competências Comportamentais &amp; Idiomas
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Comunicação Didática</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Liderança</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Organização</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Pensamento Analítico</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Resolução de Problemas</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Colaboração</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Aprendizagem Contínua</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-ice">Acessibilidade &amp; Inclusão Digital</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-emeraldShield/40 font-mono text-xs text-emeraldShield">Português (Nativo)</span>
+              <span class="px-3 py-1.5 rounded-md bg-navy-950 border border-cyber/40 font-mono text-xs text-cyber">Inglês Intermediário (B1)</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXPERIÊNCIA PRÁTICA EM CIBERSEGURANÇA E DEVOPS -->
+    <section id="experiencia" class="py-16 sm:py-20 border-b border-navy-700 bg-navy-900/30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12">
+          <span class="font-mono text-xs uppercase tracking-widest text-cyber">04. Atuação Aplicada</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-ice mt-2">
+            Experiência Prática em Cibersegurança e DevOps
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <!-- Experiência 1: Residência Hackers do Bem / RNP -->
+          <article class="bg-navy-900 border border-navy-700 rounded-xl p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="px-3 py-1 rounded-md bg-cyber/10 border border-cyber/30 font-mono text-xs text-cyber">
+                  Residência Prática &bull; 2026
+                </span>
+                <span class="font-mono text-xs text-cool">Blue Team &bull; PoP-MG / RNP</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-ice mb-3">
+                Residência em Cibersegurança — Hackers do Bem / RNP
+              </h3>
+              <p class="text-sm sm:text-base text-cool mb-5">
+                Atuação em projeto colaborativo de Gestão Preventiva de Vulnerabilidades no Ponto de Presença da RNP em Minas Gerais (PoP-MG), apoiando o ciclo de identificação, análise e revalidação técnica de falhas.
+              </p>
+              <ul class="space-y-2.5 text-sm text-cool border-t border-navy-700 pt-4">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-cyber font-mono mt-0.5" aria-hidden="true">&gt;</span>
+                  <span>Operação técnica com <strong class="text-ice">OpenVAS / GVM</strong> e centralização de achados no <strong class="text-ice">DefectDojo</strong>.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-cyber font-mono mt-0.5" aria-hidden="true">&gt;</span>
+                  <span>Análise e classificação de vulnerabilidades por criticidade, com foco em identificação de riscos e priorização de tratamento.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-cyber font-mono mt-0.5" aria-hidden="true">&gt;</span>
+                  <span>Acompanhamento do ciclo de revalidação técnica antes do encerramento de registros.</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Experiência 2: FullFast — Terabits (Projeto Integrador DevOps) -->
+          <article class="bg-navy-900 border border-navy-700 rounded-xl p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="px-3 py-1 rounded-md bg-emeraldShield/10 border border-emeraldShield/30 font-mono text-xs text-emeraldShield">
+                  Projeto Colaborativo &bull; Em desenvolvimento
+                </span>
+                <span class="font-mono text-xs text-cool">Programa FAP &bull; Terabits</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-ice mb-3">
+                FullFast | Plataforma de Deploy e Automação de Infraestrutura — Terabits
+              </h3>
+              <p class="text-sm sm:text-base text-cool mb-4">
+                Projeto integrador colaborativo do Programa FAP, voltado ao desenvolvimento de uma plataforma self-service de deploy e automação de infraestrutura, inspirada em soluções como Vercel e Render.
+              </p>
+              <p class="font-mono text-xs uppercase tracking-wider text-emeraldShield mb-2.5">
+                Contribuições Individuais em DevOps:
+              </p>
+              <ul class="space-y-2 text-sm text-cool border-t border-navy-700 pt-3 mb-5">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-emeraldShield font-mono mt-0.5" aria-hidden="true">&gt;</span>
+                  <span>Estruturação do servidor de execução e containerização com <strong class="text-ice">Docker e Docker Compose</strong>.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-emeraldShield font-mono mt-0.5" aria-hidden="true">&gt;</span>
+                  <span>Configuração de comunicação segura via <strong class="text-ice">SSH/SFTP</strong> e implementação de <strong class="text-ice">healthchecks</strong>.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-emeraldShield font-mono mt-0.5" aria-hidden="true">&gt;</span>
+                  <span>Validação técnica de componentes da infraestrutura e testes locais de compilação, empacotamento e containerização do backend Java/Spring Boot.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-emeraldShield font-mono mt-0.5" aria-hidden="true">&gt;</span>
+                  <span>Controle de versão e colaboração em equipe por meio de branches, commits e pull requests no GitHub.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="pt-4 border-t border-navy-700/80 flex flex-wrap items-center justify-between gap-3">
+              <span class="font-mono text-xs text-cool">Docker &bull; Linux &bull; SSH/SFTP &bull; Java/Spring Boot</span>
+              <a href="https://github.com/vlacerda93/FullFast" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-mono text-xs text-cyber hover:underline">
+                <span>Repositório Colaborativo</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. GALERIA INTERATIVA DE PROJETOS (12 PROJETOS + FILTROS MULTI-CATEGORIA + MODAL) -->
+    <section id="projetos" class="py-16 sm:py-20 border-b border-navy-700">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-8">
+          <span class="font-mono text-xs uppercase tracking-widest text-cyber">05. Entregáveis &amp; Laboratórios</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-ice mt-2">
+            Projetos de Destaque
+          </h2>
+          <p class="text-cool text-sm sm:text-base mt-2">
+            Seleção de 12 iniciativas organizadas por competências técnicas, com diferenciação visual entre projetos individuais, colaborativos, laboratórios práticos e simulações educacionais.
+          </p>
+        </div>
+
+        <!-- Filtros por Categoria -->
+        <div role="tablist" aria-label="Filtrar projetos por categoria" class="flex flex-wrap gap-2 mb-10">
+          <button type="button" role="tab" aria-selected="true" data-filter="todos" class="filter-btn px-4 py-2.5 rounded-lg font-mono text-xs sm:text-sm font-medium bg-cyber text-navy-950 transition-colors min-h-[44px]">
+            Todos (12)
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="Cibersegurança e Blue Team" class="filter-btn px-4 py-2.5 rounded-lg font-mono text-xs sm:text-sm font-medium bg-navy-900 text-cool border border-navy-700 hover:border-cyber transition-colors min-h-[44px]">
+            Cibersegurança e Blue Team
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="DevOps e DevSecOps" class="filter-btn px-4 py-2.5 rounded-lg font-mono text-xs sm:text-sm font-medium bg-navy-900 text-cool border border-navy-700 hover:border-cyber transition-colors min-h-[44px]">
+            DevOps e DevSecOps
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="Cloud e Infraestrutura" class="filter-btn px-4 py-2.5 rounded-lg font-mono text-xs sm:text-sm font-medium bg-navy-900 text-cool border border-navy-700 hover:border-cyber transition-colors min-h-[44px]">
+            Cloud e Infraestrutura
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="Engenharia de Software" class="filter-btn px-4 py-2.5 rounded-lg font-mono text-xs sm:text-sm font-medium bg-navy-900 text-cool border border-navy-700 hover:border-cyber transition-colors min-h-[44px]">
+            Engenharia de Software
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="Educação e Inteligência Artificial" class="filter-btn px-4 py-2.5 rounded-lg font-mono text-xs sm:text-sm font-medium bg-navy-900 text-cool border border-navy-700 hover:border-cyber transition-colors min-h-[44px]">
+            Educação e Inteligência Artificial
+          </button>
+        </div>
+
+        <!-- Status de Filtro para Leitores de Tela -->
+        <p id="filter-status" class="sr-only" aria-live="polite">Exibindo todos os 12 projetos.</p>
+
+        <!-- Grade de Cards Padronizados -->
+        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+          <!-- Cards inseridos dinamicamente -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FORMAÇÃO ACADÊMICA E QUALIFICAÇÕES TÉCNICAS -->
+    <section id="formacao" class="py-16 sm:py-20 border-b border-navy-700 bg-navy-900/30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12">
+          <span class="font-mono text-xs uppercase tracking-widest text-cyber">06. Credenciais &amp; Formação Continuada</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-ice mt-2">
+            Formação Acadêmica e Qualificações Técnicas
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <!-- Coluna Esquerda: Graduações, Pós-graduações e Programas de Formação Profissional -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="bg-navy-900 border border-navy-700 rounded-xl p-6">
+              <h3 class="font-display font-bold text-lg text-ice mb-4 pb-3 border-b border-navy-700">
+                Formação Superior &amp; Pós-Graduação
+              </h3>
+              <ul class="space-y-4">
+                <li>
+                  <span class="font-mono text-xs text-cyber">Em andamento &bull; UniFatecie</span>
+                  <p class="font-semibold text-ice text-sm sm:text-base">Bacharelado em Engenharia de Software</p>
+                </li>
+                <li>
+                  <span class="font-mono text-xs text-cyber">Em andamento &bull; UniFatecie</span>
+                  <p class="font-semibold text-ice text-sm sm:text-base">Tecnologia em Segurança da Informação</p>
+                </li>
+                <li>
+                  <span class="font-mono text-xs text-emeraldShield">Concluída</span>
+                  <p class="font-semibold text-ice text-sm sm:text-base">Pós-Graduação em Engenharia de Software</p>
+                </li>
+                <li>
+                  <span class="font-mono text-xs text-emeraldShield">Concluídas</span>
+                  <p class="font-semibold text-ice text-sm sm:text-base">Pós-Graduações em Psicopedagogia e Neuropsicopedagogia</p>
+                </li>
+                <li>
+                  <span class="font-mono text-xs text-emeraldShield">Concluída</span>
+                  <p class="font-semibold text-ice text-sm sm:text-base">Licenciatura em Pedagogia</p>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Subseção: Programas de Formação Profissional -->
+            <div class="bg-navy-900 border border-navy-700 rounded-xl p-6">
+              <h3 class="font-display font-bold text-lg text-ice mb-4 pb-3 border-b border-navy-700">
+                Programas de Formação Profissional
+              </h3>
+              <ul class="space-y-3.5 text-sm">
+                <li class="border-b border-navy-800 pb-2.5">
+                  <p class="font-semibold text-ice">Residência Profissional em Cibersegurança — Hackers do Bem / RNP</p>
+                  <span class="font-mono text-xs text-emeraldShield">2026 &bull; Concluída (PoP-MG)</span>
+                </li>
+                <li class="border-b border-navy-800 pb-2.5">
+                  <p class="font-semibold text-ice">Hackers do Bem — RNP | Cibersegurança e Blue Team</p>
+                  <span class="font-mono text-xs text-emeraldShield">2026 &bull; Formação Técnica</span>
+                </li>
+                <li class="border-b border-navy-800 pb-2.5">
+                  <p class="font-semibold text-ice">Programa FAP — Aponti Academy | DevOps</p>
+                  <span class="font-mono text-xs text-emeraldShield">2026 &bull; Trilha DevOps</span>
+                </li>
+                <li class="border-b border-navy-800 pb-2.5">
+                  <p class="font-semibold text-ice">Bolsa Futuro Digital | Backend Python com Django</p>
+                  <span class="font-mono text-xs text-cyber">2026 &bull; Formação Técnica</span>
+                </li>
+                <li class="border-b border-navy-800 pb-2.5">
+                  <p class="font-semibold text-ice">FAST — CESAR School</p>
+                  <span class="font-mono text-xs text-cyber">2026 &bull; Formação Acelerada em Soluções de Tech</span>
+                </li>
+                <li>
+                  <p class="font-semibold text-ice">Avanade Protagonize Tech</p>
+                  <span class="font-mono text-xs text-emeraldShield">Jun/2026 &bull; 100h &bull; Faculdade Impacta</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Coluna Direita: Qualificações Técnicas Comprovadas -->
+          <div class="lg:col-span-7">
+            <div class="bg-navy-900 border border-navy-700 rounded-xl p-6 sm:p-7">
+              <h3 class="font-display font-bold text-lg text-ice mb-4 pb-3 border-b border-navy-700">
+                Qualificações Técnicas e Certificados Comprovados (2026)
+              </h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="p-4 rounded-lg bg-navy-950 border border-navy-700">
+                  <span class="font-mono text-xs text-emeraldShield">Out/2026 &bull; 40h</span>
+                  <h4 class="font-semibold text-ice text-sm mt-1">Pentest Mobile Android — Turma I</h4>
+                  <p class="text-xs text-cool mt-1">Over Security Intelligence</p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-navy-950 border border-navy-700">
+                  <span class="font-mono text-xs text-emeraldShield">Jul/2026 &bull; 40h</span>
+                  <h4 class="font-semibold text-ice text-sm mt-1">Cyber Academy 2026</h4>
+                  <p class="text-xs text-cool mt-1">FEBRABAN / GoHacking</p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-navy-950 border border-navy-700">
+                  <span class="font-mono text-xs text-emeraldShield">Nov/2026 &bull; 20h</span>
+                  <h4 class="font-semibold text-ice text-sm mt-1">DevOps 360º: Da Linha de Comando à Automação</h4>
+                  <p class="text-xs text-cool mt-1">Instituto Matera</p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-navy-950 border border-navy-700">
+                  <span class="font-mono text-xs text-emeraldShield">Out/2026</span>
+                  <h4 class="font-semibold text-ice text-sm mt-1">Sensibilização para a Segurança Digital</h4>
+                  <p class="text-xs text-cool mt-1">CESAR School / Cisco Networking Academy</p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-navy-950 border border-navy-700">
+                  <span class="font-mono text-xs text-emeraldShield">Jun/2026 &bull; 10h</span>
+                  <h4 class="font-semibold text-ice text-sm mt-1">Ransomware 2026: Extorsão Tripla à Resposta</h4>
+                  <p class="text-xs text-cool mt-1">CISSA Journey</p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-navy-950 border border-navy-700">
+                  <span class="font-mono text-xs text-emeraldShield">Out/2026 &bull; 4h</span>
+                  <h4 class="font-semibold text-ice text-sm mt-1">Engenharia Social na Era da IA</h4>
+                  <p class="text-xs text-cool mt-1">Instituto Matera</p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-navy-950 border border-navy-700 sm:col-span-2">
+                  <span class="font-mono text-xs text-emeraldShield">2026 &bull; Faculdade Impacta</span>
+                  <h4 class="font-semibold text-ice text-sm mt-1">Formações Complementares em Desenvolvimento, IA e Dados</h4>
+                  <p class="text-xs text-cool mt-1">
+                    SQL: Criando e Manipulando Banco de Dados (30h) &bull; Desenvolvimento Web com ASP.NET (20h) &bull; Desenvolvimento .NET com C# (20h) &bull; Lógica de Programação Aplicada (6h) &bull; IA para Estudantes (5h) &bull; N8N Fundamentos (5h) &bull; AI-900: Fundamentos de IA no Azure (Curso).
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. SEÇÃO EXCLUSIVA: PROGRAMA EMBAIXADORES ESTUDANTIS DO GOOGLE 2026 -->
+    <section id="embaixadores-google" class="py-16 sm:py-20 border-b border-navy-700">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Barra superior com as 4 cores institucionais do Google reservadas a esta seção -->
+        <div class="h-1.5 w-full rounded-full overflow-hidden grid grid-cols-4 mb-10" aria-hidden="true">
+          <div class="bg-googleBlue"></div>
+          <div class="bg-googleRed"></div>
+          <div class="bg-googleYellow"></div>
+          <div class="bg-googleGreen"></div>
+        </div>
+
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+          <div class="max-w-3xl">
+            <span class="font-mono text-xs uppercase tracking-widest text-cyber">07. Liderança Estudantil &amp; Inteligência Artificial</span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-ice mt-2">
+              Programa Embaixadores Estudantis do Google 2026
+            </h2>
+            <p class="text-cool text-sm sm:text-base mt-3">
+              Atuação focada em liderança comunitária, engenharia de prompts, aprendizagem colaborativa e aplicação prática do <strong class="text-ice">Google Gemini</strong> em cenários de tecnologia, segurança e educação.
+            </p>
+          </div>
+
+          <!-- Indicadores Reais da Jornada -->
+          <div class="flex flex-wrap gap-3">
+            <div class="px-4 py-3 rounded-xl bg-navy-900 border border-googleBlue/50">
+              <span class="block font-mono text-xs text-cool">Jornada Total</span>
+              <span class="font-display font-bold text-lg text-ice">16 Semanas <span class="text-xs font-mono text-googleYellow font-normal">(Semana 16 em andamento)</span></span>
+            </div>
+            <div class="px-4 py-3 rounded-xl bg-navy-900 border border-googleGreen/50">
+              <span class="block font-mono text-xs text-cool">Pontuação Acumulada</span>
+              <span class="font-display font-bold text-lg text-ice">1.960 pts <span class="text-xs font-mono text-cool font-normal">(até a Semana 15)</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Badges Conquistadas (preparadas para imagens oficiais sem espaços vazios quando ausentes) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+          <!-- Badge Exploradora -->
+          <div class="bg-navy-900 border-t-4 border-t-googleBlue border-x border-b border-navy-700 rounded-xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded bg-googleBlue/15 text-googleBlue font-mono text-xs font-semibold">Nível 01</span>
+                <span class="font-mono text-xs text-cool">Semanas 1 a 4</span>
+              </div>
+              <div class="badge-img-wrapper hidden mb-4">
+                <img
+                  src="assets/badges/exploradora.png"
+                  alt="Badge oficial Exploradora do Programa Embaixadores Estudantis do Google 2026"
+                  class="w-24 h-24 object-contain rounded-xl shadow-md"
+                  onload="this.parentElement.classList.remove('hidden');"
+                  onerror="this.parentElement.remove();"
+                />
+              </div>
+              <h3 class="font-display font-bold text-lg text-ice">Badge Exploradora</h3>
+              <p class="text-sm text-cool mt-2">
+                Descobertas iniciais, experimentação estruturada das ferramentas de IA do Google e primeiras aplicações práticas em produtividade e estudos.
+              </p>
+            </div>
+          </div>
+
+          <!-- Badge Expert de Comunidade -->
+          <div class="bg-navy-900 border-t-4 border-t-googleGreen border-x border-b border-navy-700 rounded-xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded bg-googleGreen/15 text-googleGreen font-mono text-xs font-semibold">Nível 02</span>
+                <span class="font-mono text-xs text-cool">Semanas 5 a 9</span>
+              </div>
+              <div class="badge-img-wrapper hidden mb-4">
+                <img
+                  src="assets/badges/expert-comunidade.png"
+                  alt="Badge oficial Expert de Comunidade do Programa Embaixadores Estudantis do Google 2026"
+                  class="w-24 h-24 object-contain rounded-xl shadow-md"
+                  onload="this.parentElement.classList.remove('hidden');"
+                  onerror="this.parentElement.remove();"
+                />
+              </div>
+              <h3 class="font-display font-bold text-lg text-ice">Badge Expert de Comunidade</h3>
+              <p class="text-sm text-cool mt-2">
+                Aprofundamento técnico em engenharia de prompts, produção de conteúdos formativos e apoio colaborativo à comunidade estudantil.
+              </p>
+            </div>
+          </div>
+
+          <!-- Badge Catalisadora -->
+          <div class="bg-navy-900 border-t-4 border-t-googleRed border-x border-b border-navy-700 rounded-xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded bg-googleRed/15 text-googleRed font-mono text-xs font-semibold">Nível 03</span>
+                <span class="font-mono text-xs text-cool">A partir da Semana 10</span>
+              </div>
+              <div class="badge-img-wrapper hidden mb-4">
+                <img
+                  src="assets/badges/catalisadora.png"
+                  alt="Badge oficial Catalisadora do Programa Embaixadores Estudantis do Google 2026"
+                  class="w-24 h-24 object-contain rounded-xl shadow-md"
+                  onload="this.parentElement.classList.remove('hidden');"
+                  onerror="this.parentElement.remove();"
+                />
+              </div>
+              <h3 class="font-display font-bold text-lg text-ice">Badge Catalisadora</h3>
+              <p class="text-sm text-cool mt-2">
+                Reconhecimento pela consistência, liderança e mobilização de iniciativas presenciais e digitais com impacto na formação tecnológica.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ações de Destaque -->
+        <div class="bg-navy-900 border border-navy-700 rounded-xl p-6 sm:p-8 space-y-5">
+          <h3 class="font-display font-bold text-xl text-ice">
+            Ações Práticas, Liderança e Aplicações com Google Gemini
+          </h3>
+          <ul class="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm sm:text-base text-cool">
+            <li class="flex items-start gap-3">
+              <span class="w-2 h-2 rounded-full bg-googleBlue mt-2 shrink-0" aria-hidden="true"></span>
+              <div>
+                <strong class="text-ice">Encontro Presencial na Aponti Academy (27/11/2026):</strong> Planejamento e condução da sessão <em>"Do Prompt à Solução"</em> para estudantes das trilhas de QA, DevOps e Dados, abordando engenharia de prompts e investigação de incidente simulado com Google Gemini.
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-2 h-2 rounded-full bg-googleYellow mt-2 shrink-0" aria-hidden="true"></span>
+              <div>
+                <strong class="text-ice">FAP Arena 2026:</strong> Desenvolvimento de recurso educacional gamificado com Google Gemini e Firebase para engajamento e revisão de conteúdos técnicos.
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-2 h-2 rounded-full bg-googleRed mt-2 shrink-0" aria-hidden="true"></span>
+              <div>
+                <strong class="text-ice">Xeque-Mate Digital Arena:</strong> Elaboração de projeto educacional gamificado voltado à conscientização sobre engenharia social, análise de e-mails suspeitos e validação de evidências.
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-2 h-2 rounded-full bg-googleGreen mt-2 shrink-0" aria-hidden="true"></span>
+              <div>
+                <strong class="text-ice">Liderança, Comunicação e Aprendizagem Colaborativa:</strong> Articulação entre repertório pedagógico e uso estruturado de IA generativa para apoiar estudantes em formação técnica.
+              </div>
+            </li>
+          </ul>
+
+          <!-- Galeria responsiva de fotografias reais do encontro (oculta automaticamente enquanto os arquivos não estiverem presentes) -->
+          <div id="event-gallery-container" class="hidden pt-6 border-t border-navy-700">
+            <h4 class="font-display font-bold text-base text-ice mb-4">
+              Registros do Encontro Presencial — Aponti Academy (27/11/2026)
+            </h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <figure class="event-photo-item hidden rounded-xl overflow-hidden border border-navy-700 bg-navy-950">
+                <img
+                  src="assets/events/fap-01.png"
+                  alt="Alexsandra Tavares reunida com estudantes das trilhas de tecnologia na Aponti Academy diante da tela do Grupo de Estudos durante o encontro presencial em 27/11/2026"
+                  class="w-full h-auto object-contain"
+                  onload="this.parentElement.classList.remove('hidden'); document.getElementById('event-gallery-container').classList.remove('hidden');"
+                  onerror="this.parentElement.remove();"
+                />
+              </figure>
+              <figure class="event-photo-item hidden rounded-xl overflow-hidden border border-navy-700 bg-navy-950">
+                <img
+                  src="assets/events/fap-02.webp"
+                  alt="Registro fotográfico 2 do encontro presencial Do Prompt à Solução na Aponti Academy em 27/11/2026"
+                  class="w-full h-56 object-cover object-top"
+                  onload="this.parentElement.classList.remove('hidden'); document.getElementById('event-gallery-container').classList.remove('hidden');"
+                  onerror="this.parentElement.remove();"
+                />
+              </figure>
+              <figure class="event-photo-item hidden rounded-xl overflow-hidden border border-navy-700 bg-navy-950">
+                <img
+                  src="assets/events/fap-03.webp"
+                  alt="Registro fotográfico 3 do encontro presencial Do Prompt à Solução na Aponti Academy em 27/11/2026"
+                  class="w-full h-56 object-cover object-top"
+                  onload="this.parentElement.classList.remove('hidden'); document.getElementById('event-gallery-container').classList.remove('hidden');"
+                  onerror="this.parentElement.remove();"
+                />
+              </figure>
+              <figure class="event-photo-item hidden rounded-xl overflow-hidden border border-navy-700 bg-navy-950">
+                <img
+                  src="assets/events/fap-04.webp"
+                  alt="Registro fotográfico 4 do encontro presencial Do Prompt à Solução na Aponti Academy em 27/11/2026"
+                  class="w-full h-56 object-cover object-top"
+                  onload="this.parentElement.classList.remove('hidden'); document.getElementById('event-gallery-container').classList.remove('hidden');"
+                  onerror="this.parentElement.remove();"
+                />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. PESQUISA CIENTÍFICA, ACESSIBILIDADE E INCLUSÃO DIGITAL -->
+    <section id="pesquisa" class="py-16 sm:py-20 border-b border-navy-700 bg-navy-900/30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-10">
+          <span class="font-mono text-xs uppercase tracking-widest text-cyber">08. Produção Técnico-Científica</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-ice mt-2">
+            Pesquisa Científica, Acessibilidade e Inclusão Digital
+          </h2>
+        </div>
+
+        <article class="bg-navy-900 border border-navy-700 rounded-xl p-6 sm:p-8 lg:p-10">
+          <div class="flex flex-wrap items-center gap-3 mb-4">
+            <span class="px-3 py-1 rounded-md bg-cyber/15 border border-cyber/40 font-mono text-xs text-cyber font-medium">
+              Resumo homologado em 09/12/2026
+            </span>
+            <span class="px-3 py-1 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-cool">
+              Trabalho em avaliação acadêmica
+            </span>
+          </div>
+
+          <h3 class="font-display font-bold text-xl sm:text-2xl text-ice leading-snug mb-3">
+            Tecnologia Assistiva e Acessibilidade Digital: uma análise técnico-psicopedagógica dos recursos de apoio à leitura e compreensão textual
+          </h3>
+
+          <p class="font-mono text-xs sm:text-sm text-cool mb-6">
+            Autoria: <strong class="text-ice">Alexsandra Tavares Sabino da Silva</strong> &bull; Coautoria e Orientação: <strong class="text-ice">Letícia Correia Souza</strong> (Programa FAP / Aponti Academy) &bull; Eixo: Experiência, Acessibilidade e Inclusão Digital
+          </p>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start border-t border-navy-700 pt-6">
+            <div class="lg:col-span-7 space-y-4 text-sm sm:text-base text-cool">
+              <p>
+                Pesquisa aplicada, qualitativa, exploratória e descritiva que realiza uma análise comparativa das funcionalidades nativas de acessibilidade nos navegadores <strong class="text-ice">Microsoft Edge</strong> e <strong class="text-ice">Google Chrome</strong>, avaliando personalização visual, leitura em voz alta, recursos linguísticos, inteligência artificial, usabilidade, estabilidade e permissões de acesso.
+              </p>
+              <p>
+                Como contribuição central, o estudo propõe a <strong class="text-ice">Matriz de Requisitos Técnico-Psicopedagógicos (MRTP)</strong>, estruturada em <strong class="text-cyber">19 critérios distribuídos em seis dimensões</strong>, integrando fundamentos psicopedagógicos, características tecnológicas e aspectos de segurança e privacidade como dimensões complementares.
+              </p>
+            </div>
+
+            <div class="lg:col-span-5 bg-navy-950 border border-navy-700 rounded-xl p-5">
+              <h4 class="font-display font-bold text-sm uppercase tracking-wider text-cyber mb-3">
+                Escopo Metodológico da MRTP
+              </h4>
+              <ul class="space-y-2 text-xs sm:text-sm text-cool">
+                <li class="flex justify-between border-b border-navy-800 pb-2">
+                  <span>Critérios sistematizados:</span>
+                  <strong class="font-mono text-ice">19 critérios</strong>
+                </li>
+                <li class="flex justify-between border-b border-navy-800 pb-2">
+                  <span>Agrupamento estrutural:</span>
+                  <strong class="font-mono text-ice">6 dimensões</strong>
+                </li>
+                <li class="flex justify-between border-b border-navy-800 pb-2">
+                  <span>Natureza do instrumento:</span>
+                  <strong class="font-mono text-ice">Propositivo</strong>
+                </li>
+                <li class="flex justify-between">
+                  <span>Situação atual:</span>
+                  <strong class="font-mono text-emeraldShield">Em avaliação</strong>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10. CONTATO PROFISSIONAL -->
+    <section id="contato" class="py-16 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-navy-900 border border-navy-700 rounded-2xl p-6 sm:p-10 lg:p-12">
+          <div class="max-w-3xl">
+            <span class="font-mono text-xs uppercase tracking-widest text-cyber">09. Conexão &amp; Oportunidades</span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-ice mt-2 mb-4">
+              Contato Profissional e Networking
+            </h2>
+            <p class="text-cool text-sm sm:text-base mb-8">
+              Disponível para conexões profissionais, oportunidades, projetos colaborativos e iniciativas nas áreas de <strong class="text-ice">Cibersegurança, Blue Team, DevSecOps, Engenharia de Software e inovação tecnológica</strong>.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <!-- E-mail Profissional com opção de cópia segura -->
+            <div class="bg-navy-950 border border-navy-700 rounded-xl p-5 flex flex-col justify-between">
+              <div>
+                <span class="font-mono text-xs text-cyber">E-mail Profissional</span>
+                <p class="font-mono text-sm text-ice mt-1 break-all">alexsa.tavares@gmail.com</p>
+              </div>
+              <div class="flex flex-wrap gap-2 mt-4">
+                <a href="mailto:alexsa.tavares@gmail.com" class="inline-flex items-center justify-center px-3.5 py-2 rounded-lg bg-cyber text-navy-950 font-semibold text-xs hover:bg-sky-300 transition-colors min-h-[40px]">
+                  Enviar E-mail
+                </a>
+                <button type="button" id="copy-email-btn" class="inline-flex items-center justify-center px-3.5 py-2 rounded-lg bg-navy-900 text-cool border border-navy-700 hover:border-cyber text-xs font-medium transition-colors min-h-[40px]">
+                  Copiar E-mail
+                </button>
+              </div>
+              <p id="copy-feedback" class="font-mono text-xs text-emeraldShield mt-2 hidden" role="status" aria-live="polite">
+                Endereço copiado para a área de transferência.
+              </p>
+            </div>
+
+            <!-- LinkedIn -->
+            <div class="bg-navy-950 border border-navy-700 rounded-xl p-5 flex flex-col justify-between">
+              <div>
+                <span class="font-mono text-xs text-cyber">Rede Profissional</span>
+                <p class="font-semibold text-ice text-base mt-1">LinkedIn</p>
+                <p class="font-mono text-xs text-cool mt-0.5">linkedin.com/in/aletavaress</p>
+              </div>
+              <div class="mt-4">
+                <a href="https://www.linkedin.com/in/aletavaress" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-navy-900 text-ice border border-navy-700 hover:border-cyber text-xs font-semibold transition-colors min-h-[40px]">
+                  <span>Conectar no LinkedIn</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- GitHub -->
+            <div class="bg-navy-950 border border-navy-700 rounded-xl p-5 flex flex-col justify-between">
+              <div>
+                <span class="font-mono text-xs text-cyber">Código &amp; Laboratórios</span>
+                <p class="font-semibold text-ice text-base mt-1">GitHub</p>
+                <p class="font-mono text-xs text-cool mt-0.5">github.com/alexsabrasil</p>
+              </div>
+              <div class="mt-4">
+                <a href="https://github.com/alexsabrasil" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-navy-900 text-ice border border-navy-700 hover:border-cyber text-xs font-semibold transition-colors min-h-[40px]">
+                  <span>Explorar Repositórios</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="border-t border-navy-700 bg-navy-950 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cool">
+      <div>
+        <p class="font-semibold text-ice">Alexsandra Tavares</p>
+        <p class="mt-1">Da Educação à Tecnologia: conectando conhecimento, inovação e segurança digital.</p>
+      </div>
+      <div class="font-mono text-center sm:text-right">
+        <p>Arquitetura Segura &amp; Clareza Pedagógica</p>
+        <p class="text-cool/70 mt-1">Portfólio Profissional &bull; Versão 2.0</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL ACESSÍVEL DE DETALHES DO PROJETO -->
+  <div
+    id="project-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-navy-950/85 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div class="bg-navy-900 border border-navy-700 rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl relative">
+      <div class="flex items-start justify-between gap-4 pb-4 border-b border-navy-700">
+        <div>
+          <div class="flex flex-wrap items-center gap-2 mb-2">
+            <span id="modal-category" class="px-2.5 py-0.5 rounded bg-cyber/15 border border-cyber/30 font-mono text-xs text-cyber"></span>
+            <span id="modal-classification" class="px-2.5 py-0.5 rounded bg-navy-950 border border-navy-700 font-mono text-xs text-emeraldShield"></span>
+          </div>
+          <h3 id="modal-title" class="font-display font-bold text-xl sm:text-2xl text-ice"></h3>
+        </div>
+        <button
+          id="modal-close-btn"
+          type="button"
+          class="p-2 rounded-lg bg-navy-950 text-cool hover:text-ice border border-navy-700 hover:border-cyber min-w-[44px] min-h-[44px] flex items-center justify-center shrink-0"
+          aria-label="Fechar janela de detalhes do projeto"
+        >
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="space-y-5 py-5 text-sm sm:text-base text-cool">
+        <div>
+          <h4 class="font-mono text-xs uppercase tracking-wider text-cyber mb-1">Situação Atual</h4>
+          <p id="modal-status" class="text-ice font-medium"></p>
+        </div>
+
+        <div>
+          <h4 class="font-mono text-xs uppercase tracking-wider text-cyber mb-1">Objetivo / Problema</h4>
+          <p id="modal-objective"></p>
+        </div>
+
+        <div>
+          <h4 class="font-mono text-xs uppercase tracking-wider text-cyber mb-1">Solução Desenvolvida</h4>
+          <p id="modal-solution"></p>
+        </div>
+
+        <div>
+          <h4 class="font-mono text-xs uppercase tracking-wider text-cyber mb-1">Contribuição Individual</h4>
+          <p id="modal-contribution"></p>
+        </div>
+
+        <div>
+          <h4 class="font-mono text-xs uppercase tracking-wider text-cyber mb-2">Competências Demonstradas</h4>
+          <div id="modal-skills" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <div>
+          <h4 class="font-mono text-xs uppercase tracking-wider text-cyber mb-1">Evidências e Acesso</h4>
+          <p id="modal-evidence" class="text-sm"></p>
+        </div>
+      </div>
+
+      <div id="modal-links" class="pt-4 border-t border-navy-700 flex flex-wrap items-center justify-between gap-3">
+        <!-- Links dinâmicos inseridos aqui quando públicos -->
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPT DE INTERATIVIDADE, FILTROS E ACESSIBILIDADE -->
+  <script>
+    // Base de dados auditada dos 12 projetos com suporte a múltiplas categorias e distinção visual de tipo
+    const projectsData = [
+      {
+        id: 1,
+        title: "Gestão Preventiva de Vulnerabilidades — Residência Hackers do Bem/RNP",
+        categories: ["Cibersegurança e Blue Team"],
+        typeBadge: "Projeto Colaborativo",
+        typeColor: "text-cyber bg-cyber/10 border-cyber/30",
+        classification: "Projeto Colaborativo (Residência Prática)",
+        status: "Concluído (2026)",
+        featured: true,
+        summary: "Atuação em gestão preventiva de vulnerabilidades no PoP-MG/RNP utilizando OpenVAS/GVM e DefectDojo para análise de riscos e priorização.",
+        technologies: ["OpenVAS / GVM", "DefectDojo", "CVSS", "Análise de Riscos", "Blue Team"],
+        objective: "Identificar, analisar e classificar vulnerabilidades técnicas em infraestrutura de rede acadêmica para orientar a correção e a mitigação de riscos.",
+        solution: "Fluxo estruturado de varredura, registro centralizado, classificação por criticidade e revalidação técnica antes do encerramento de falhas no DefectDojo.",
+        contribution: "Operação técnica com OpenVAS/GVM e DefectDojo, triagem e classificação de achados por nível de criticidade para apoiar a priorização pela equipe de infraestrutura.",
+        skills: ["Gestão de Vulnerabilidades", "OpenVAS/GVM", "DefectDojo", "Priorização de Riscos", "Trabalho Colaborativo"],
+        evidence: "Evidenciado no Dossiê Profissional (Residência em Cibersegurança Hackers do Bem / RNP — PoP-MG). Ambiente institucional restrito, sem repositório público.",
+        githubUrl: null,
+        demoUrl: null
+      },
+      {
+        id: 2,
+        title: "FullFast | Plataforma de Deploy e Automação de Infraestrutura — Terabits",
+        categories: ["DevOps e DevSecOps", "Engenharia de Software", "Cloud e Infraestrutura"],
+        typeBadge: "Projeto Colaborativo",
+        typeColor: "text-cyber bg-cyber/10 border-cyber/30",
+        classification: "Projeto Colaborativo | DevOps e Engenharia de Software",
+        status: "Em desenvolvimento",
+        featured: true,
+        summary: "Projeto integrador colaborativo do Programa FAP voltado ao desenvolvimento de uma plataforma self-service de deploy e automação de infraestrutura.",
+        technologies: ["Docker", "Docker Compose", "Linux", "SSH", "SFTP", "Git", "GitHub", "Java/Spring Boot"],
+        objective: "Desenvolver de forma colaborativa uma plataforma self-service de deploy e automação de infraestrutura inspirada em soluções como Vercel e Render.",
+        solution: "Arquitetura modular em desenvolvimento pela equipe do projeto integrador, reunindo backend, automação de execução e containerização.",
+        contribution: "Contribuições individuais em DevOps: estruturação do servidor de execução, containerização com Docker e Docker Compose, configuração de comunicação segura via SSH/SFTP, implementação de healthchecks, validação técnica de componentes da infraestrutura, testes locais de compilação/empacotamento/containerização do backend Java e colaboração via branches, commits e pull requests.",
+        skills: ["Docker & Docker Compose", "SSH/SFTP", "Healthchecks", "Linux", "Java/Spring Boot (Containerização)", "Git Flow"],
+        evidence: "Repositório colaborativo oficial disponível no GitHub.",
+        githubUrl: "https://github.com/vlacerda93/FullFast",
+        demoUrl: null
+      },
+      {
+        id: 3,
+        title: "Dashboard de Vulnerabilidades",
+        categories: ["Cibersegurança e Blue Team", "Engenharia de Software"],
+        typeBadge: "Projeto Individual",
+        typeColor: "text-emeraldShield bg-emeraldShield/10 border-emeraldShield/30",
+        classification: "Projeto Individual (Laboratório Técnico)",
+        status: "Em evolução contínua",
+        featured: true,
+        summary: "Aplicação em Python para análise de riscos, classificação CVSS e monitoramento de indicadores de segurança.",
+        technologies: ["Python", "CVSS", "Análise de Riscos", "Blue Team"],
+        objective: "Consolidar e visualizar achados de vulnerabilidades para facilitar a análise de severidade (CVSS) e apoiar a tomada de decisão defensiva.",
+        solution: "Dashboard desenvolvido integralmente em Python com foco em monitoramento de segurança e roadmap planejado para filtros por severidade, sistema operacional e indicadores MTTD/MTTR.",
+        contribution: "Autoria integral da concepção, desenvolvimento em Python e estruturação dos conceitos aplicados de Blue Team e Gestão de Vulnerabilidades.",
+        skills: ["Python", "CVSS", "Gestão de Vulnerabilidades", "Monitoramento de Segurança"],
+        evidence: "Código-fonte público disponível no GitHub.",
+        githubUrl: "https://github.com/alexsabrasil/dashboard-vulnerabilidades",
+        demoUrl: null
+      },
+      {
+        id: 4,
+        title: "PayLivre Cloud Security Lab",
+        categories: ["Cloud e Infraestrutura", "Cibersegurança e Blue Team", "DevOps e DevSecOps"],
+        typeBadge: "Simulação Educacional",
+        typeColor: "text-amber-300 bg-amber-400/10 border-amber-400/30",
+        classification: "Simulação Educacional (Projeto Individual)",
+        status: "Repositório e demonstração públicos",
+        featured: true,
+        summary: "Simulação educacional interativa de Cloud Security, Blue Team e DevSecOps para prática de conceitos defensivos.",
+        technologies: ["HTML5", "JavaScript", "CSS3", "Cloud Security"],
+        objective: "Proporcionar um ambiente interativo de aprendizagem para explorar cenários simulados de segurança em nuvem e defesa cibernética.",
+        solution: "Aplicação web interativa contendo simulações educacionais voltadas a conceitos de Cloud Security, Blue Team e boas práticas de DevSecOps.",
+        contribution: "Autoria integral do roteiro educacional, interface interativa e publicação via GitHub Pages.",
+        skills: ["Fundamentos de Cloud Security", "Blue Team", "Design Educacional Interativo"],
+        evidence: "Repositório público e demonstração interativa disponíveis no GitHub Pages (caráter explicitamente educacional e simulado).",
+        githubUrl: "https://github.com/alexsabrasil/paylivre-cloud-security-lab",
+        demoUrl: "https://alexsabrasil.github.io/paylivre-cloud-security-lab/"
+      },
+      {
+        id: 5,
+        title: "DevSecOps Command Center",
+        categories: ["DevOps e DevSecOps", "Cibersegurança e Blue Team"],
+        typeBadge: "Simulação Educacional",
+        typeColor: "text-amber-300 bg-amber-400/10 border-amber-400/30",
+        classification: "Simulação Educacional (Projeto Individual)",
+        status: "Repositório e demonstração públicos",
+        featured: true,
+        summary: "Simulação educacional demonstrativa de pipeline CI/CD com etapas de SAST, SCA, métricas de segurança e terminal interativo.",
+        technologies: ["HTML5", "DevSecOps", "SAST / SCA", "CI/CD"],
+        objective: "Ilustrar de forma didática e visual os princípios de Shift Left e Secure by Design integrados a esteiras de entrega contínua.",
+        solution: "Dashboard interativo criado com apoio do Gemini Canvas simulando execuções de pipeline CI/CD, verificações SAST/SCA e terminal demonstrativo.",
+        contribution: "Autoria integral da concepção pedagógica, arquitetura visual e publicação como ferramenta demonstrativa.",
+        skills: ["Cultura DevSecOps", "Shift Left Security", "SAST e SCA (Conceitos)", "Comunicação Técnica"],
+        evidence: "Repositório e demonstração públicos. Nota explícita: possui finalidade educacional e demonstrativa, com métricas simuladas que não representam ambiente de produção.",
+        githubUrl: "https://github.com/alexsabrasil/DevSeCops-Commander-Center",
+        demoUrl: "https://alexsabrasil.github.io/DevSeCops-Commander-Center/"
+      },
+      {
+        id: 6,
+        title: "DevSecOps API Service Pattern",
+        categories: ["DevOps e DevSecOps", "Cibersegurança e Blue Team", "Engenharia de Software"],
+        typeBadge: "Laboratório Técnico",
+        typeColor: "text-purple-300 bg-purple-400/10 border-purple-400/30",
+        classification: "Projeto Individual (Laboratório DevSecOps)",
+        status: "Repositório público (com roadmap)",
+        featured: true,
+        summary: "API Node.js estruturada com Docker multi-stage, testes automatizados e pipeline DevSecOps com Gitleaks e Trivy.",
+        technologies: ["Node.js", "JavaScript", "Docker Multi-Stage", "Gitleaks", "Trivy", "GitHub Actions"],
+        objective: "Demonstrar um padrão de serviço backend que incorpora verificações automatizadas de segurança e empacotamento enxuto desde o início do ciclo.",
+        solution: "Serviço API em Node.js com construção Docker multi-stage, suíte de testes automatizados e análise de segredos (Gitleaks) e vulnerabilidades de imagem (Trivy).",
+        contribution: "Autoria integral da API, configuração do Dockerfile multi-stage e integração das ferramentas de segurança no pipeline.",
+        skills: ["Segurança em Containers", "Trivy", "Gitleaks", "Docker Multi-Stage", "Testes Automatizados"],
+        evidence: "Repositório público no GitHub (URL oficial preservada conforme registro).",
+        githubUrl: "https://github.com/alexsabrasil/devsecops-api-service-pattern.",
+        demoUrl: null
+      },
+      {
+        id: 7,
+        title: "Observability API Lab",
+        categories: ["DevOps e DevSecOps", "Cloud e Infraestrutura"],
+        typeBadge: "Laboratório Técnico",
+        typeColor: "text-purple-300 bg-purple-400/10 border-purple-400/30",
+        classification: "Projeto Individual (Laboratório DevOps)",
+        status: "Repositório público",
+        featured: false,
+        summary: "Laboratório prático de monitoramento de API utilizando Prometheus, Alertmanager e Docker.",
+        technologies: ["Prometheus", "Alertmanager", "Docker", "Observabilidade"],
+        objective: "Praticar a instrumentação de métricas, monitoramento contínuo e configuração de regras de alerta em serviços conteinerizados.",
+        solution: "Ambiente de laboratório integrado com Docker reunindo exposição de métricas de API, coleta pelo Prometheus e gerenciamento de alertas via Alertmanager.",
+        contribution: "Autoria integral da configuração dos serviços de observabilidade e documentação do laboratório.",
+        skills: ["Observabilidade", "Prometheus", "Alertmanager", "Docker"],
+        evidence: "Repositório público documentado no GitHub.",
+        githubUrl: "https://github.com/alexsabrasil/observability-api-lab",
+        demoUrl: null
+      },
+      {
+        id: 8,
+        title: "Ansible, Molecule e Testinfra",
+        categories: ["Cloud e Infraestrutura", "DevOps e DevSecOps"],
+        typeBadge: "Laboratório Técnico",
+        typeColor: "text-purple-300 bg-purple-400/10 border-purple-400/30",
+        classification: "Projeto Individual (Laboratório IaC)",
+        status: "Concluído (Trilha DevOps FAP)",
+        featured: false,
+        summary: "Laboratório de Infraestrutura como Código (IaC) para automação e testes idempotentes de servidor Nginx em contêiner Ubuntu.",
+        technologies: ["Ansible", "Molecule", "Testinfra", "Docker", "Nginx"],
+        objective: "Automatizar a instalação e configuração do servidor web Nginx em contêiner Ubuntu, validando idempotência e conformidade por meio de testes automatizados.",
+        solution: "Playbooks Ansible testados em ciclo completo com Molecule, Docker e verificações automatizadas escritas com Testinfra.",
+        contribution: "Autoria integral do laboratório desenvolvido na trilha DevOps do Programa FAP (Aponti Academy).",
+        skills: ["Infraestrutura como Código (IaC)", "Ansible", "Molecule", "Testinfra", "Idempotência"],
+        evidence: "Repositório público no GitHub com documentação técnica completa.",
+        githubUrl: "https://github.com/alexsabrasil/lab-ansible-molecule-testinfra",
+        demoUrl: null
+      },
+      {
+        id: 9,
+        title: "Desafio Kubernetes",
+        categories: ["Cloud e Infraestrutura", "DevOps e DevSecOps"],
+        typeBadge: "Laboratório Técnico",
+        typeColor: "text-purple-300 bg-purple-400/10 border-purple-400/30",
+        classification: "Projeto Individual (Laboratório Prático)",
+        status: "Repositório público",
+        featured: false,
+        summary: "Laboratório prático de orquestração de contêineres e manifestos declarativos em Kubernetes.",
+        technologies: ["Kubernetes", "Contêineres", "YAML", "Orquestração"],
+        objective: "Aplicar conceitos fundamentais de orquestração de contêineres, definição de workloads e exposição de serviços em ambiente Kubernetes.",
+        solution: "Estruturação de manifestos e exercícios práticos voltados à implantação e gerenciamento de aplicações em cluster Kubernetes.",
+        contribution: "Autoria integral da resolução e organização dos arquivos no perfil público do GitHub.",
+        skills: ["Kubernetes", "Orquestração de Contêineres", "Infraestrutura Declarativa"],
+        evidence: "Disponível no perfil público do GitHub (github.com/alexsabrasil).",
+        githubUrl: "https://github.com/alexsabrasil",
+        demoUrl: null
+      },
+      {
+        id: 10,
+        title: "LendoMais Cloud Deploy",
+        categories: ["Engenharia de Software", "Cloud e Infraestrutura", "DevOps e DevSecOps"],
+        typeBadge: "Projeto Individual",
+        typeColor: "text-emeraldShield bg-emeraldShield/10 border-emeraldShield/30",
+        classification: "Projeto Individual (Trilha DevOps FAP)",
+        status: "Concluído (Repositório público)",
+        featured: false,
+        summary: "Aplicação Full Stack conteinerizada com frontend, backend e banco de dados integrados para implantação em nuvem.",
+        technologies: ["JavaScript", "CSS3", "HTML5", "Docker", "PostgreSQL"],
+        objective: "Integrar as camadas de frontend, backend e banco de dados em uma aplicação funcional preparada para deploy em nuvem.",
+        solution: "Aplicação Full Stack empacotada com Dockerfile para garantir portabilidade e implantação consistente em ambiente cloud.",
+        contribution: "Autoria integral do desenvolvimento e configuração de empacotamento na Trilha de DevOps do Programa FAP.",
+        skills: ["Desenvolvimento Full Stack", "Docker", "Integração de Banco de Dados", "Cloud Deploy"],
+        evidence: "Repositório público no GitHub.",
+        githubUrl: "https://github.com/alexsabrasil/lendormais-cloud-deploy",
+        demoUrl: null
+      },
+      {
+        id: 11,
+        title: "FAP Arena 2026",
+        categories: ["Educação e Inteligência Artificial", "Engenharia de Software"],
+        typeBadge: "Projeto Individual",
+        typeColor: "text-emeraldShield bg-emeraldShield/10 border-emeraldShield/30",
+        classification: "Projeto Individual (Embaixadores Google 2026)",
+        status: "Desenvolvido em 2026",
+        featured: false,
+        summary: "Recurso educacional gamificado desenvolvido com Google Gemini e Firebase para engajamento e revisão de conteúdos técnicos.",
+        technologies: ["Google Gemini", "Firebase", "Engenharia de Prompts", "Gamificação"],
+        objective: "Tornar a revisão de temas técnicos mais dinâmica e participativa por meio de mecânicas de quiz interativo apoiadas por IA.",
+        solution: "Plataforma educacional gamificada construída com Google Gemini e Firebase para suporte a atividades formativas.",
+        contribution: "Concepção pedagógica, engenharia de prompts e desenvolvimento completo do recurso no âmbito do Programa Embaixadores Estudantis do Google 2026.",
+        skills: ["Google Gemini", "Firebase", "Gamificação Educacional", "Engenharia de Prompts"],
+        evidence: "Documentado no Dossiê Profissional (Programa Embaixadores Estudantis do Google 2026). Repositório privado, sem link público.",
+        githubUrl: null,
+        demoUrl: null
+      },
+      {
+        id: 12,
+        title: "Xeque-Mate Digital Arena",
+        categories: ["Educação e Inteligência Artificial", "Cibersegurança e Blue Team"],
+        typeBadge: "Simulação Educacional",
+        typeColor: "text-amber-300 bg-amber-400/10 border-amber-400/30",
+        classification: "Projeto Educacional (Security Awareness)",
+        status: "Desenvolvido em 2026",
+        featured: true,
+        summary: "Projeto educacional desenvolvido para conscientização sobre engenharia social, análise de e-mails suspeitos e validação de evidências.",
+        technologies: ["Security Awareness", "Engenharia Social", "Análise de Phishing", "Gamificação"],
+        objective: "Capacitar participantes na identificação de vetores de engenharia social, análise crítica de mensagens suspeitas e verificação de evidências digitais.",
+        solution: "Dinâmica educacional gamificada estruturada em desafios práticos de análise de cenários de phishing e tomada de decisão preventiva.",
+        contribution: "Autoria integral da concepção metodológica, roteiro dos desafios de conscientização e estruturação didática.",
+        skills: ["Security Awareness", "Prevenção à Engenharia Social", "Análise de Phishing", "Design Instrucional"],
+        evidence: "Registrado no Dossiê Profissional como projeto educacional desenvolvido no Programa Embaixadores Estudantis do Google 2026.",
+        githubUrl: null,
+        demoUrl: null
+      }
+    ];
+
+    // Referências DOM
+    const projectsGrid = document.getElementById('projects-grid');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const filterStatus = document.getElementById('filter-status');
+
+    // Referências do Modal
+    const modal = document.getElementById('project-modal');
+    const modalCloseBtn = document.getElementById('modal-close-btn');
+    const modalCategory = document.getElementById('modal-category');
+    const modalClassification = document.getElementById('modal-classification');
+    const modalTitle = document.getElementById('modal-title');
+    const modalStatus = document.getElementById('modal-status');
+    const modalObjective = document.getElementById('modal-objective');
+    const modalSolution = document.getElementById('modal-solution');
+    const modalContribution = document.getElementById('modal-contribution');
+    const modalEvidence = document.getElementById('modal-evidence');
+    const modalSkills = document.getElementById('modal-skills');
+    const modalLinks = document.getElementById('modal-links');
+    // Renderização dos Cards de Projeto com altura padronizada e suporte a múltiplas categorias
+    function renderProjects(filter = 'todos') {
+      const filtered = filter === 'todos'
+        ? projectsData
+        : projectsData.filter(p => p.categories.includes(filter));
+
+      projectsGrid.innerHTML = '';
+
+      filtered.forEach(project => {
+        const card = document.createElement('article');
+        const borderHighlight = project.featured
+          ? 'border-navy-700 hover:border-cyber/80'
+          : 'border-navy-700 hover:border-cyber/50';
+        card.className = `h-full bg-navy-900 border ${borderHighlight} rounded-xl p-6 flex flex-col justify-between transition-colors`;
+
+        const techBadges = project.technologies
+          .map(tech => `<span class="px-2.5 py-1 rounded bg-navy-950 border border-navy-700 font-mono text-[11px] text-cool">${tech}</span>`)
+          .join('');
+
+        const categoryLabels = project.categories.join(' • ');
+
+        card.innerHTML = `
+          <div class="flex-1 flex flex-col">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-0.5 rounded border font-mono text-[11px] font-medium ${project.typeColor}">
+                ${project.typeBadge}
+              </span>
+              <span class="font-mono text-[11px] text-cool">
+                ${project.status}
+              </span>
+            </div>
+
+            <p class="font-mono text-[11px] text-cyber mb-1.5">
+              ${categoryLabels}
+            </p>
+
+            <h3 class="font-display font-bold text-lg text-ice leading-snug mb-2.5">
+              ${project.title}
+            </h3>
+
+            <p class="text-sm text-cool mb-5 flex-1">
+              ${project.summary}
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-navy-700/80 mt-auto">
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              ${techBadges}
+            </div>
+
+            <button
+              type="button"
+              data-project-id="${project.id}"
+              class="open-modal-btn w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-navy-950 hover:bg-cyber hover:text-navy-950 text-ice border border-navy-700 hover:border-cyber font-semibold text-xs sm:text-sm transition-colors min-h-[44px]"
+              aria-label="Ver detalhes do projeto ${project.title}"
+            >
+              <span>Ver Detalhes</span>
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </button>
+          </div>
+        `;
+
+        projectsGrid.appendChild(card);
+      });
+
+      // Atualiza mensagem acessível de contagem
+      filterStatus.textContent = filter === 'todos'
+        ? `Exibindo todos os ${filtered.length} projetos.`
+        : `Exibindo ${filtered.length} projeto(s) na categoria ${filter}.`;
+
+      // Associa eventos aos botões recém-criados
+      document.querySelectorAll('.open-modal-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const id = Number(e.currentTarget.getAttribute('data-project-id'));
+          openProjectModal(id, e.currentTarget);
+        });
+      });
+    }
+
+    // Lógica de Filtros
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const selected = btn.getAttribute('data-filter');
+
+        filterButtons.forEach(b => {
+          b.setAttribute('aria-selected', 'false');
+          b.classList.remove('bg-cyber', 'text-navy-950');
+          b.classList.add('bg-navy-900', 'text-cool', 'border', 'border-navy-700');
+        });
+
+        btn.setAttribute('aria-selected', 'true');
+        btn.classList.remove('bg-navy-900', 'text-cool', 'border', 'border-navy-700');
+        btn.classList.add('bg-cyber', 'text-navy-950');
+
+        renderProjects(selected);
+      });
+    });
+
+    // Abertura do Modal Acessível
+    function openProjectModal(projectId, triggerElement) {
+      const project = projectsData.find(p => p.id === projectId);
+      if (!project) return;
+
+      lastFocusedElement = triggerElement || document.activeElement;
+
+      modalCategory.textContent = project.categories.join(' • ');
+      modalClassification.textContent = project.classification;
+      modalTitle.textContent = project.title;
+      modalStatus.textContent = project.status;
+      modalObjective.textContent = project.objective;
+      modalSolution.textContent = project.solution;
+      modalContribution.textContent = project.contribution;
+      modalEvidence.textContent = project.evidence;
+
+      modalSkills.innerHTML = project.skills
+        .map(skill => `<span class="px-3 py-1 rounded-md bg-navy-950 border border-navy-700 font-mono text-xs text-cool">${skill}</span>`)
+        .join('');
+
+      // Links públicos somente quando realmente existentes
+      let linksHtml = '';
+      if (project.githubUrl) {
+        linksHtml += `
+          <a href="${project.githubUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-cyber text-navy-950 font-semibold text-xs sm:text-sm hover:bg-sky-300 transition-colors min-h-[44px]">
+            <span>Acessar Repositório no GitHub</span>
+            <span aria-hidden="true">&nearr;</span>
+          </a>
+        `;
+      } else {
+        linksHtml += `
+          <span class="font-mono text-xs text-cool/80">
+            Repositório privado ou ambiente institucional restrito
+          </span>
+        `;
+      }
+
+      if (project.demoUrl) {
+        linksHtml += `
+          <a href="${project.demoUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-navy-950 text-emeraldShield border border-emeraldShield/40 hover:border-emeraldShield font-semibold text-xs sm:text-sm transition-colors min-h-[44px]">
+            <span>Abrir Simulação Interativa</span>
+            <span aria-hidden="true">&nearr;</span>
+          </a>
+        `;
+      }
+
+      modalLinks.innerHTML = linksHtml;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      modalCloseBtn.focus();
+    }
+
+    // Fechamento do Modal
+    function closeProjectModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+      if (lastFocusedElement) {
+        lastFocusedElement.focus();
+      }
+    }
+
+    modalCloseBtn.addEventListener('click', closeProjectModal);
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        closeProjectModal();
+      }
+    });
+
+    // Fechamento via tecla Escape (WCAG 2.2)
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+        closeProjectModal();
+      }
+    });
+
+    // Menu Mobile Acessível
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('icon-menu-open');
+    const iconClose = document.getElementById('icon-menu-close');
+
+    function toggleMobileMenu(forceClose = false) {
+      const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+      const shouldOpen = forceClose ? false : !isExpanded;
+
+      mobileMenuBtn.setAttribute('aria-expanded', String(shouldOpen));
+      mobileMenuBtn.setAttribute('aria-label', shouldOpen ? 'Fechar menu de navegação' : 'Abrir menu de navegação');
+
+      if (shouldOpen) {
+        mobileMenu.classList.remove('hidden');
+        iconOpen.classList.add('hidden');
+        iconClose.classList.remove('hidden');
+      } else {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      }
+    }
+
+    mobileMenuBtn.addEventListener('click', () => toggleMobileMenu());
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => toggleMobileMenu(true));
+    });
+
+    // Cópia rápida de e-mail profissional
+    const copyEmailBtn = document.getElementById('copy-email-btn');
+    const copyFeedback = document.getElementById('copy-feedback');
+
+    if (copyEmailBtn) {
+      copyEmailBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText('alexsa.tavares@gmail.com');
+          copyFeedback.classList.remove('hidden');
+          setTimeout(() => {
+            copyFeedback.classList.add('hidden');
+          }, 4000);
+        } catch (err) {
+          copyFeedback.textContent = 'E-mail: alexsa.tavares@gmail.com';
+          copyFeedback.classList.remove('hidden');
+        }
+      });
+    }
+
+    // Inicialização
+    document.addEventListener('DOMContentLoaded', () => {
+      renderProjects('todos');
+    });
+  </script>
+</body>
+</html>
